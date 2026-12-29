@@ -1,0 +1,6 @@
+{
+  "name": "KVKT Precast Monitor",
+  "description": "Construction progress dashboard, master plan tracker, and live 3D/2D structural member highlighter for the Kun Vela & Kun Tara (KVKT) precast housing project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
